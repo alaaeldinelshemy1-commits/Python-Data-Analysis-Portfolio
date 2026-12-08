@@ -74,5 +74,7 @@ Python-Data-Analysis-Portfolio/
 ```
 
 ## Connect
-* **GitHub:** [[alaaeldinelshemy1-commits](https://github.com)](https://github.com/alaaeldinelshemy1-commits/Python-Data-Analysis-Portfolio)
-* **LinkedIn:** https://www.linkedin.com/in/alaa-elshemy-759801394/overlay/contact-info/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BOeA1MFXuQ36q5vhuQPSb1A%3D%3D
+## Connect
+* **GitHub:** [alaaeldinelshemy1-commits](https://github.com)
+* **LinkedIn:** [Alaa Eldin Ali Hassan](https://linkedin.com)
+
